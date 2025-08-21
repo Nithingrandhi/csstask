@@ -1,0 +1,54 @@
+.img{
+    border: 2px solid black;
+    border: 0px;
+    position: relative;
+}
+img{
+    margin-top: 50px;
+    width: 100%;
+    height: 700px;
+}
+.text{
+    position: absolute;
+    top: 400px;
+    left: 600px;
+    font-size: x-large;
+    color: white;
+}
+span{
+    background-color: rgb(27, 22, 22);
+    padding: 20px;
+    margin-right: 20px;
+}
+.conatiner{
+    height: 600px;
+    margin: 30px;
+}
+.firstrow{
+    height: 300px;
+}
+.secondrow{
+    height: 300px;
+}
+.house{
+    height: 300px;
+    width: 330px;
+    display: inline-block;
+    margin-top: 0px;
+    margin-left: 10px;
+    img{
+        width: 100%;
+        height: 250px;
+        margin-top: 0px;
+    }
+    position: relative;
+}
+.housetype{
+    position: absolute;
+    top: 0px;
+    border: 1px solid black;
+    background-color: black;
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+}
